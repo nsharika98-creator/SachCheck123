@@ -1,0 +1,6 @@
+{
+  "name": "SachCheck",
+  "description": "Check WhatsApp forwards and images before sharing. Get traffic-light verdicts, red flags, verification steps, and polite replies in English, Telugu, and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
